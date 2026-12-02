@@ -1,0 +1,5 @@
+.git
+.env
+docs
+prometheus
+**/node_modules
